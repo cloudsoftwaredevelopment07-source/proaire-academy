@@ -36,7 +36,7 @@ export default function Home() {
           <source src={videoUrl} type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/40 to-black/70" />
-        
+
         <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-sm mb-6">
             Formación profesional • 16 módulos
@@ -52,7 +52,7 @@ export default function Home() {
               href="https://antoniolopex.gumroad.com/l/qrhpz"
               className="px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-xl transition"
             >
-              Comprar por $97
+              Comprar por $99.99 USD
             </a>
             <a
               href="/login"
@@ -130,7 +130,7 @@ export default function Home() {
           href="https://antoniolopex.gumroad.com/l/qrhpz"
           className="inline-block mt-8 px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-xl transition"
         >
-          Comprar por $97
+          Comprar por $99.99 USD
         </a>
       </section>
     </div>

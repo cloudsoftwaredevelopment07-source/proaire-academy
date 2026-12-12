@@ -1,15 +1,14 @@
 'use client'
 
 import { useSearchParams } from 'next/navigation'
-import { useEffect, useState } from 'react'
+import { useEffect, useState, Suspense } from 'react'
 import { createClient } from '@/lib/supabase'
 
-export default function Certificado() {
+function CertificadoContent() {
   const searchParams = useSearchParams()
   const score = searchParams.get('score') || '0'
   const [code, setCode] = useState('')
   const [userName, setUserName] = useState('')
-  const [saved, setSaved] = useState(false)
 
   useEffect(() => {
     const generateAndSave = async () => {
@@ -21,18 +20,12 @@ export default function Certificado() {
       const newCode = `PROAIRE-${Math.random().toString(36).substring(2, 8).toUpperCase()}`
       setCode(newCode)
 
-      const { error } = await supabase.from('certificates').insert({
+      await supabase.from('certificates').insert({
         code: newCode,
         user_name: name,
         score: parseInt(score),
         status: 'ACTIVE'
       })
-
-      if (error) {
-        console.error('Error saving certificate:', error)
-      } else {
-        setSaved(true)
-      }
     }
     generateAndSave()
   }, [score])
@@ -94,5 +87,13 @@ export default function Certificado() {
         </div>
       </div>
     </div>
+  )
+}
+
+export default function Certificado() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-black text-white flex items-center justify-center">Cargando...</div>}>
+      <CertificadoContent />
+    </Suspense>
   )
 }

@@ -1,10 +1,10 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useState, Suspense } from 'react'
 import { createClient } from '@/lib/supabase'
 import { useRouter, useSearchParams } from 'next/navigation'
 
-export default function Perfil() {
+function PerfilContent() {
   const [user, setUser] = useState<any>(null)
   const [name, setName] = useState('')
   const [loading, setLoading] = useState(true)
@@ -130,5 +130,13 @@ export default function Perfil() {
         </form>
       </div>
     </div>
+  )
+}
+
+export default function Perfil() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-black text-white flex items-center justify-center">Cargando...</div>}>
+      <PerfilContent />
+    </Suspense>
   )
 }
