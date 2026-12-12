@@ -6,10 +6,10 @@ export default function Privacidad() {
       <header className="border-b border-zinc-800 px-4 md:px-8 py-4">
         <a href="/" className="text-sm text-zinc-400 hover:text-white">← Volver</a>
       </header>
-      
+
       <div className="max-w-3xl mx-auto p-4 md:p-8">
         <h1 className="text-2xl md:text-3xl font-semibold">Política de Privacidad</h1>
-        <p className="text-zinc-500 text-sm mt-2">Última actualización: Diciembre 2024</p>
+        <p className="text-zinc-500 text-sm mt-2">Última actualización: Diciembre 2026</p>
 
         <div className="mt-8 space-y-6 text-zinc-300 text-sm leading-relaxed">
           <section>
