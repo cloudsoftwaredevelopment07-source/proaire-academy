@@ -52,7 +52,7 @@ export default function Home() {
               href="https://antoniolopex.gumroad.com/l/qrhpz"
               className="px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-xl transition"
             >
-              Comprar por $97
+              Comprar por $99.99 USD
             </a>
             <a
               href="/login"
@@ -130,7 +130,7 @@ export default function Home() {
           href="https://antoniolopex.gumroad.com/l/qrhpz"
           className="inline-block mt-8 px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-xl transition"
         >
-          Comprar por $97
+          Comprar por $99.99 USD
         </a>
       </section>
       {/* Footer */}
