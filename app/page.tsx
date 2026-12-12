@@ -36,7 +36,7 @@ export default function Home() {
           <source src={videoUrl} type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/40 to-black/70" />
-        
+
         <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-sm mb-6">
             Formación profesional • 16 módulos
@@ -133,11 +133,11 @@ export default function Home() {
           Comprar por $97
         </a>
       </section>
-    {/* Footer */}
+      {/* Footer */}
       <footer className="border-t border-zinc-800 py-8 px-6">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-sm text-zinc-500">
-            © 2024 ProAire Academy. Todos los derechos reservados.
+            © 2026 ProAire Academy. Todos los derechos reservados.
           </div>
           <div className="flex gap-6 text-sm">
             <a href="/privacidad" className="text-zinc-400 hover:text-white transition">
